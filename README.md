@@ -93,3 +93,6 @@ It helps management identify valuable customer segments, understand which produc
 By analysing promotional and non-promotional sales, the business can evaluate its marketing strategies and plan future offers more effectively.
 
 Monthly sales analysis also helps the company prepare for periods of higher demand, manage inventory and plan marketing activities accordingly.
+
+## 8. Screenshots
+![Dashboard Preview].()
