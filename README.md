@@ -96,3 +96,4 @@ Monthly sales analysis also helps the company prepare for periods of higher dema
 
 ## 8. Screenshots
 ![Dashboard Preview](https://github.com/HomikaBrahmankar/RetailSales-CustomerAnalyticsDashboard/blob/main/Sales%2CProduct%20%26%20Promotion%20Performance.png)
+![Dashboard Preview]()
