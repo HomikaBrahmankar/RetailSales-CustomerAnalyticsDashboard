@@ -1,4 +1,3 @@
-
 # Retail Sales & Customer Analytics Dashboard
 
 ## 1. Project Overview
@@ -55,5 +54,42 @@ To develop an interactive Power BI dashboard that helps the retail business moni
 - Total Quantity Sold: 7,125
 - Total Customers: 50
 
-8. Project Screenshots
-![Dashboard Preview].()
+### 6.2 Customer Segmentation
+
+- Regular customers contributed 77.9% of total revenue.
+- Just 7 high-value customers contributed 19.8% of revenue.
+- Regular customers represented 82% of the customer base.
+
+### 6.3 Geographical Analysis
+
+- Madhya Pradesh contributed 23.56% of total profit.
+- Maharashtra contributed 20.82%.
+- Uttar Pradesh contributed 20.11%.
+- Together, these three states accounted for 64.49% of total profit.
+
+### 6.4 Product Performance
+
+- Apple iPhone 14 was the top-performing product, generating ₹2.25 Cr in sales.
+- Apple MacBook generated ₹2.08 Cr in sales.
+- Sony Bravia generated ₹2.05 Cr in sales.
+
+### 6.5 Promotion Effectiveness
+
+- Promotional transactions contributed 20.5% of total sales.
+- Sales without offers accounted for ₹10.29 Cr.
+- Sales with offers accounted for ₹2.66 Cr.
+
+### 6.6 Monthly Sales Trends
+
+- October recorded the highest monthly sales at ₹1.23 Cr.
+- March recorded the lowest monthly sales at ₹0.88 Cr.
+
+## 7. Business Impact
+
+This dashboard helps retail businesses make informed decisions by providing a clear understanding of sales performance, customer behaviour and profitability.
+
+It helps management identify valuable customer segments, understand which products contribute most to sales and determine which geographical regions generate the highest profit.
+
+By analysing promotional and non-promotional sales, the business can evaluate its marketing strategies and plan future offers more effectively.
+
+Monthly sales analysis also helps the company prepare for periods of higher demand, manage inventory and plan marketing activities accordingly.
